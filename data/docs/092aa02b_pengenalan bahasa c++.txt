@@ -1,0 +1,355 @@
+MODUL  
+Pengenalan Bahasa C++, Algoritma 
+Pemrograman, Integrated Development 
+Equipment (IDE) Visual C++ dan Dasar 
+Dasar Bahasa C++   
+ 
+  
+Modul Praktikum  
+C++ 
+Dasar Pemrograman Komputer  
+ 
+  
+ 
+Semester G enap  2017/2018 
+  
+JURUSAN TEKNIK ELEKTRO  
+FAKULTAS TEKNIK  
+1 Teknik Elektro - FT 
+Modul Praktik um Dasar Pemrograman Komputer  
+ 
+MODUL 1  
+PENGENALAN  BAHASA C++ ,ALGORITMA 
+PEMROGRAMAN,INTEGRATED DEVELOPMENT EQUIPMENT 
+(IDE) VISUAL C++ dan DASAR -DASAR BAHASA C++  
+ 
+A. Tujuan  
+Setelah mempelajari bab ini diharapkan mahasiswa akan mampu :  
+ Memahami sejarah perkembangan bahasa C++.  
+ Mengenal  dan memahami algoritma  program dengan flowchart.  
+ Mengenal dan menggunakan IDE C++ dengan baik.  
+ Mengenal dan memahami penggunaan Identifier , tipe data, variable, 
+assignment, komentar, dan konstanta.  
+ Membuat program sederhana menggunakan bahasa C++.  
+ 
+B. Dasar Teori  
+Sejarah Perkembangan Bahasa C++  
+C++ adalah  bahasa pemrograman  komputer  yang di buat oleh Bjarne 
+Stroustrup , yang merupakan perkembangan dari bahasa C  dikembangkan 
+di Bong Labs  (Dennis Ritchie ) pada awal tahun 1970 -an, Bahasa itu diturunkan 
+dari bahasa sebelumnya, yaitu B, Pada awalnya, bahasa tersebut dirancang 
+sebagai bahasa pemrograman yang dijalankan pada sistem  Unix, Pada 
+perkembangannya, versi ANSI (American National Standart Institute) . Bahasa 
+pemrograman C  menjadi versi dominan, Meskipun versi tersebut sekarang jarang 
+dipakai dalam pengembangan sistem dan jaringan maupun untuk sistem 
+embedded, Bjarne Stroustrup pada Bel labs pertama kali mengembangkan C++ 
+pada awal  1980 -an. Untuk mendukung fitur -fitur pada C++, dibangun efisiensi dan 
+sistem support untuk pemrograman tingkat rendah (low level coding).  Pada C++ 
+ditambahkan konsep -konsep baru seperti class dengan s ifat-sifatnya seperti 
+inheritance dan overloading.  Salah satu perbedaan yang paling mendasar dengan 
+bahasa C adalah dukungan terhadap konsep pemrograman berorientasi objek 
+(Object Oriented Programming ). 
+ 
+ 
+ Teknik Elektro - FT 
+Modul Praktik um Dasar Pemrograman Komputer  
+ 
+Algoritma Pemrograman  
+Algoritma adalah metode dan tahapan sistematis yang digunakan untuk 
+memecahkan suatu permasalahan. Sedangkan pemrograman adalah proses 
+pembuatan program  dengan menerapkan algoritma dan struktur data tertentu 
+menggunakan bahasa pemrograman.  Struktur data adalah tempat tatanan 
+penyimpanan data yang dibutuhkan program pada komputer.  
+ 
+Gambar 1.1 Bagan Struktur Program  
+Kode program yang telah ditulis kemudian akan di -compile dan dieksekusi 
+untuk menjalankannya. Compile adalah menerjemahkan kode program yang 
+ditulis menggunakan bahasa pemrograman, ke bahasa mesin yang dapat 
+dimengerti oleh komputer sehingga komputer mengerti apa yang diperintahkan.  
+ 
+Gambar 1.2 Mekanisme Eksekusi Program  
+ 
+ 
+ 
+Teknik Elektro - FT 
+Modul Praktik um Dasar Pemrograman Komputer  
+ 
+Flowchart  
+Flowchart atau diagram alir merupakan sebuah diagram dengan simbol -
+simbol  grafis yang menyatakan aliran algoritma atau proses yang menampilkan 
+langkah -langkah, secara berurutan dengan menghubungkan masing masing 
+langkah tersebut menggunakan tanda panah. Diagram ini bisa memberi solusi 
+selangkah demi selangkah untuk  penyelesaian masalah yang ada di dalam 
+proses atau algoritma tersebut.  
+ 
+ 
+Gambar 1.3 Simbol -simbol flowchart  
+Berikut ini adalah contoh flowchart program sederhana :  
+Teknik Elektro - FT 
+Modul Praktik um Dasar Pemrograman Komputer  
+ 
+ 
+Gambar 1.4 Contoh flowchat program sederhana  
+ 
+Mengenal  IDE ( Integrated Development Equipment) MinGW Developer Studio  
+ 
+IDE ( Integrated Development Equipment ) adalah program komputer yang 
+memiliki beberapa fasilitas yang diperlukan dalam pembangunan perangkat 
+lunak. Tujuan dari IDE adalah untuk menyediakan semua utilitas yang diperlukan 
+dalam membangun perangkat lunak. IDE pada MinGW Developer  Studio terbagi 
+menjadi lima bagian yaitu  
+ 
+Teknik Elektro - FT 
+Modul Praktik um Dasar Pemrograman Komputer  
+ 
+ 
+Gambar 1.5 Tampilan IDE MinGW Developer Studio  
+ 
+a) Menu Toolbar  
+Menu utama yang terdiri dari ; File,Edit,View,Project, Build,Debug ,Tools 
+,Windows dan Help.  
+b) Toolbar  
+Menampilkan beberapa tool dari menu toolbar maupun sub menu -nya. 
+c) Code Editor Window  
+Tempat  dituliskannya kode program.  
+d) Message Window  
+Menampilkan pesan -pesan pada proses kompilasi dan link program.  
+e) File View Window  
+Menampilkan program yang sedang dibuka dan dikerjakan.  
+ 
+ 
+ 
+ 
+ 
+Code Editor Window  File View Window  
+ 
+Message Window  
+ Menu To olbar 
+Toolbar Teknik Elektro - FT 
+Modul Praktik um Dasar Pemrograman Komputer  
+ 
+Pengoperasian MinGW Developer Studio  
+1. Membuka aplikasi MinGW  
+ 
+Gambar 1.6 Tampilan awal MinGW  
+2. Membuat Project baru  
+Klik menu File dan pilih new (Ctrl + N)  
+ 
+Gambar 1.7 Tampilan membuat project baru  
+Pilih tab “Projects” dan pilih “Win32Console..” . Beri nama project pada 
+Project name dan pilih letak penyimpanan project tersebut di Location. Klik 
+OK. 
+3. Membuat File baru  
+Klik menu File d an pilih new (Ctrl + N)  
+Teknik Elektro - FT 
+Modul Praktik um Dasar Pemrograman Komputer  
+ 
+ 
+Gambar 1.8 Tampilan membuat file baru  
+ 
+Pilih tab “Files” dan pilih “C/C++ Source File” . Beri nama file pada File name 
+dan pilih letak penyimpanan file tersebut di Location. Klik OK.  
+4. Membuat program sederhana  
+ 
+Gambar 1.9 Program  Sederhana  
+ 
+5. Mengcompile dan eksekusi file  
+Klik tombol “compile” pada toolbar atau Ctrl + F7.  
+ 
+Gambar 1.10 Message Window  
+ 
+Pastikan tidak ada peringatan error atau warning yang membuat program 
+tidak dapat di jalankan. Kemudian kik tombol “execute program”  atau Ctrl + 
+F5.  
+ 
+Gambar 1.11 Compile dan Execute  
+Teknik Elektro - FT 
+Modul Praktik um Dasar Pemrograman Komputer  
+ 
+6. Hasilnya  
+ 
+Gambar 1.12 Output program  
+ 
+Struktur Sederhana Program C++  
+ 
+ 
+Gambar 1.13 Stuktur sederhana program C/C++  
+ 
+ 
+Komponen Bahasa C++  
+  
+1. Header  
+File Header adalah file yang berisi deklarasi untuk berbagai fungsi yang 
+dibutuhkan oleh program baik itu sebagai standar Input/Output maupun 
+sebagai syntax. File Header dalam C++ digunakan untuk memanggil library -
+library yang ada sehingga suatu f ungsi dapat digunakan secara baik dan benar. 
+Beberapa contoh file header di dalam C++ sebagi berikut :  
+Header File  
+Deklarasi Fungsi Utama  
+Baris Program  Teknik Elektro - FT 
+Modul Praktik um Dasar Pemrograman Komputer  
+ 
+ 
+Gambar 1.14 Contoh file header  
+2. Fungsi Utama  
+Setiap program yang ditulis dengan menggunakan bahasa C harus 
+mempunyai fungsi utama, fungsi tersebut bernama  main(). Fungsi inilah yang 
+akan dipanggil pertama kali pada saat eksekusi program. Apabila ada fungsi 
+lain yang dibuat, maka fungsi tersebut akan dijankan ketika dipanggil di fungsi 
+utama. Hal ini karena bahasa C/C++ merupakan bahasa procedural yan g 
+menerapkan konsep runtutan (program dieksekusi baris -perbaris dari atas ke 
+bawah secara berurutan).  
+3. Identifier / Pengenal  
+Identifier  adalah suatu nama yang biasa dipakai dalam pemrograman 
+untuk menyatakan variabel, konstanta, tipe data, dan fungsi. Aturan untuk 
+penulisan identifier antara lain:  
+1. Tidak boleh dimulai dengan karakter non huruf  
+2. Tidak boleh ada spasi  
+3. Tidak boleh menggunak an karakter -karakter ~ ! @ # $ % ^ & * ( ) + ` - = { } 
+[ ] : " ; ' < > ? , . / |  
+4. Tidak boleh menggunakan reserved words yang ada dalam C/C++.  
+Teknik Elektro - FT 
+Modul Praktik um Dasar Pemrograman Komputer  
+ 
+Reserved Word atau Keyword merupakan kata -kata yang telah ada/ 
+didefinisikan oleh bahasa pemrograman yang bersang kutan. Kata -kata 
+tersebut telah memiliki definisi yang sudah tetap dan tidak dapat diubah. 
+Karena telah memiliki definisi tertentu, maka kata -kata ini tidak dapat 
+digunakan sebagai identifier.  
+ 
+Gambar 1.15 Reserved Words C/C++  
+4. Tipe Data  
+Tipe Data  adalah jenis nilai yang dapat ditampung oleh suatu variabel. 
+Berikut ini tipe data yang terdapat dalam C++ :  
+ 
+Gambar 1.16 Jenis – jenis tipe data  
+5. Deklarasi Variabel  
+Variabel  merupakan suatu tempat untuk menampung data atau konstanta 
+di memori yang mempunyai nilai atau data yang dapat berubah – ubah selama 
+proses program. Seperti halnya Pascal, variabel yang digunakan dalam 
+Teknik Elektro - FT 
+Modul Praktik um Dasar Pemrograman Komputer  
+ 
+program harus dideklarasikan terlebih dahulu. Pengert ian deklarasi di sini yaitu 
+mengenalkan variabel ke program dan menentukan tipe datanya. Berikut ini 
+contoh pendeklarasian variabel:  
+int jumlah;  
+float  harga_satuan, variabel1;  
+char  saya, kamu;  
+ 
+6. Assigment  
+Proses assignment  adalah proses pemberian nilai kepada suatu 
+variabel yang telah dideklarasikan. Berikut adalah contoh assignment:  
+Jumlah = 10;  
+Harga_satuan = 23.456;  
+Saya = ‘B’;  
+Kamu = ‘2’;  
+Berikut ini contoh program yang menggambarkan deklarasi variabel 
+dan assignment:  
+Contoh 1 :  
+ 
+Gambar 1.17 Contoh deklarasi variable dan assignment  
+Contoh 2 :  
+Teknik Elektro - FT 
+Modul Praktik um Dasar Pemrograman Komputer  
+ 
+ 
+Gambar 1.18 Contoh deklarasi variable dan assignment  
+7. Konstanta  
+Konstanta  adalah identifier yang terkait nilai tidak bisa biasanya diubah 
+oleh program selama pelaksanaannya. Untuk pendeklarasian konstanta dalam 
+C++ mirip dengan Pascal. Contoh penulisan kode program (sintaks) adalah 
+seperti berikut :  
+const  tipe_data nama_konstanta = value;  
+const int mhs = 20;  
+ 
+8. Komentar  
+Komentar digunakan untuk memberikan penjelasan pada program dan 
+tidak akan dieksekusi dalam program. Contoh penulisan komentar dalam 
+program adalah sebagai berikut:  
+ 
+Gambar 1.19 Contoh komentar  
+ 
+ 
+LATIHAN  
+Teknik Elektro - FT 
+Modul Praktik um Dasar Pemrograman Komputer  
+ 
+1. Tuliskan kembali kode program di bawah ini dan identifikasi  
+(header,variable,assignment dsb ) ?  
+A. 
+ 
+B. 
+ 
+2. Buatlah program sederhana untuk menghitung luas lingkaran !  
+3. Tuliskan  kembali program di bawah ini dan simpan dengan ekstensi :  
+a. Ekstensi .cpp  
+b. Eksten si .c         
+Teknik Elektro - FT 
+Modul Praktik um Dasar Pemrograman Komputer  
+ 
+ 
+4. Adakah perbedaan output kedua program pada no 3 ? Jelaskan !  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Teknik Elektro - FT 
+Modul Praktik um Dasar Pemrograman Komputer  
+ 
+TUGAS PRAKTIKUM  
+ 
+1. Identifikasi kode program di bawah ini.  
+ 
+ 
+ 
+2. Identifikasi kesalahan kode program di bawah ini. Kemudian tulislah kembali 
+dengan kode program yang benar.  
+ 
+ 
+ 
+                                                                                            
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Teknik Elektro - FT 
+Modul Praktik um Dasar Pemrograman Komputer  
+ 
+TUGAS RUMAH  
+ 
+1. Buatlah program konversi suhu sederhana dari Celcius di ubah menjadi 
+Fahrenheit, Kelvin dan Reamur dengan tampilan program di bawah ini :  
+  
+ 
+ 
+ 
+Keterangan Program  
+Inputan dari keyboard  
+Hasil konversi  

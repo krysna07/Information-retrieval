@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2 style="text-align:center; margin-top: 40px;">Hasil pencarian untuk "{{ query }}"</h2>
+<p style="text-align:center; font-weight: 500;">{{ results|length }} dokumen ditemukan.</p>
+
+<ul class="search-results">
+    {% for doc in results %}
+    <li class="result-item">
+        <h5>{{ doc.filename }}</h5>
+        <div class="labels">
+            <span class="label">Format: {{ doc.extension }}</span>
+            <span class="score">Score: {{ '%.4f'|format(doc.score) }}</span>
+        </div>
+        <a href="{{ url_for('view_document', doc_id=doc.id) }}" class="view-btn">Lihat Dokumen</a>
+    </li>
+    {% endfor %}
+</ul>
+
+{% endblock %}

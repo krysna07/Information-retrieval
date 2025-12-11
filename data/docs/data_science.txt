@@ -1,0 +1,3 @@
+Data Science merupakan disiplin ilmu yang menggabungkan statistik, pemrograman, dan analisis data untuk mendapatkan wawasan yang berguna dari data mentah. 
+Seorang data scientist menggunakan berbagai teknik seperti visualisasi data, machine learning, dan big data processing. 
+Python adalah bahasa yang paling sering digunakan dalam data science karena memiliki banyak library seperti Pandas, NumPy, dan scikit-learn.

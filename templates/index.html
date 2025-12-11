@@ -1,0 +1,70 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container">
+
+    <h1>SmartSearch ID</h1>
+    <p>🔍 Pencarian Dokumen Cerdas untuk Era Digital</p>
+
+    <!-- Kotak Pencarian -->
+    <form action="{{ url_for('search') }}" method="GET" class="search-box">
+        <input type="text" name="q" placeholder="Masukkan kata kunci dokumen..." required>
+        <button type="submit">Cari</button>
+    </form>
+
+    <!-- Tombol Aksi -->
+    <div class="action-buttons">
+        <a href="{{ url_for('upload') }}">📤 Upload Dokumen</a>
+        <a href="{{ url_for('reindex') }}">🔄 Rebuild Index</a>
+    </div>
+
+    <!-- Fitur & Spesifikasi Sistem - LAYOUT HORIZONTAL -->
+    <div class="feature-section">
+        <h3>Fitur & Spesifikasi Sistem Pencarian</h3>
+
+        <div class="feature-item">
+            <h4>Algoritma Pencarian</h4>
+            <p>Hybrid Elementer + Balanced Multi-Search Index (BMSI).</p>
+        </div>
+        <div class="feature-item">
+            <h4>Pengurutan Hasil</h4>
+            <p>Berdasarkan Relevansi, Tanggal, atau Abjad (A-Z).</p>
+        </div>
+        <div class="feature-item">
+            <h4>Penyaringan Pencarian</h4>
+            <p>Pemikiran Lanjutan & Penyaringan Harian untuk performa optimal.</p>
+        </div>
+        <div class="feature-item">
+            <h4>Analisis Performa</h4>
+            <p>Hybrid Elementer + TF-BFF, target < 0.001 detik, akurasi hingga 99.2%.</p>
+        </div>
+        <div class="feature-item">
+            <h4>Format File</h4>
+            <p>PDF, DOC, DOCX, TXT, PCR, EMC, OOC, TCP.</p>
+        </div>
+    </div>
+
+    <!-- Hasil Pencarian -->
+    {% if results %}
+    <h2 style="text-align:center; margin-top: 50px;">Hasil pencarian untuk "{{ query }}"</h2>
+    <p style="text-align:center; font-weight: 500;">{{ results|length }} dokumen ditemukan.</p>
+
+    <div class="search-results">
+        {% for doc in results %}
+        <div class="result-card">
+            <h5>{{ doc.filename }}</h5>
+            <div class="labels">
+                <span class="label">Format: {{ doc.extension }}</span>
+                <span class="score">Score: {{ '%.4f'|format(doc.score) }}</span>
+            </div>
+            <a href="{{ url_for('view_document', doc_id=doc.id) }}" class="view-btn">Lihat Dokumen</a>
+        </div>
+        {% endfor %}
+    </div>
+    {% endif %}
+
+</div>
+
+<footer>
+    © 2025 SmartSearch ID — Dibuat oleh <strong>I Gusti Krysna DevaNanda</strong>
+</footer>
+{% endblock %}

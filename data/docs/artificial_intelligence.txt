@@ -1,0 +1,3 @@
+Artificial Intelligence atau kecerdasan buatan adalah cabang ilmu komputer yang berfokus pada pembuatan sistem yang dapat berpikir dan belajar seperti manusia. 
+AI digunakan dalam berbagai bidang seperti pengenalan wajah, mobil otonom, chatbot, serta rekomendasi konten di platform digital. 
+Salah satu cabang AI yang populer adalah machine learning, yang memungkinkan komputer belajar dari data tanpa harus diprogram secara eksplisit.

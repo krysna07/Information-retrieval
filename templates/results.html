@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Hasil pencarian untuk "{{ query }}"</h2>
+
+{% if results %}
+  <p>{{ results|length }} dokumen ditemukan.</p>
+  <ul class="list-group">
+    {% for r in results %}
+      <li class="list-group-item">
+        <h5>{{ r.id }}</h5>
+        <small class="text-muted">Score: {{ r.score }}</small>
+        <div class="mt-2">
+          <a href="{{ url_for('view_doc', filename=r.id) }}" class="btn btn-primary btn-sm">
+            Lihat Dokumen
+          </a>
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+{% else %}
+  <p class="text-muted">Tidak ada dokumen yang cocok.</p>
+{% endif %}
+{% endblock %}

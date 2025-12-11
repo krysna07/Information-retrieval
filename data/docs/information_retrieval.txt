@@ -1,0 +1,4 @@
+Information Retrieval adalah proses mencari informasi yang relevan dari kumpulan data yang besar. 
+Sistem IR digunakan di mesin pencari seperti Google, yang bekerja dengan cara mengindeks dokumen dan menghitung relevansi berdasarkan query pengguna. 
+Konsep penting dalam IR meliputi tokenisasi, stemming, TF-IDF, dan cosine similarity. 
+Dalam dunia akademik, IR menjadi dasar pengembangan teknologi pencarian teks dan sistem rekomendasi.

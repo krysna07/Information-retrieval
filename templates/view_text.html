@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>{{ filename }}</h3>
+<pre style="white-space: pre-wrap; background: #f8f9fa; padding: 10px; border-radius: 8px;">{{ content }}</pre>
+<a href="{{ url_for('list_docs') }}" class="btn btn-secondary mt-3">Kembali</a>
+{% endblock %}
